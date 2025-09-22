@@ -1,0 +1,37 @@
+[project]
+name = "cff"
+version = "1.0.0"
+description = "Counterfactual and Factual Explainer for MTPP"
+readme = "README.md"
+requires-python = "==3.12.*"
+
+[dependency-groups]
+base = [
+    "torch",
+    "torchvision",
+    "torchaudio",
+    "numpy",
+    "einops",
+    "scipy",
+    "scikit-learn",
+    "tqdm",
+    "matplotlib",
+    "seaborn",
+    "pyyaml",
+]
+
+# Settings for uv
+[tool.uv]
+# Something we need during development while not when release.
+default-groups = ["base",]
+
+# Install pytorch from the official pytorch repo.
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+torchaudio = { index = "pytorch-cu128" }
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true

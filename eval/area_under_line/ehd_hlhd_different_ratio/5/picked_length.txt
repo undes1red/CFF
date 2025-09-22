@@ -1,0 +1,2 @@
+epsilon_d: 1.0, epsilon_l: 0.5
+The length of distilled_history: 34.309006143523156±29.27513617837513. We record 2σ. The model performs better as the length decreases.

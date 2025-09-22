@@ -1,0 +1,115 @@
+python3 ../start.py ehd_train\
+        --dataset_name retweet_10_25 \
+        --no_seed \
+        --used_dataloader_name generic \
+        --n_training_steps 100000 \
+        --n_evaluation_steps 1000 \
+        --n_report_steps 1000 \
+        -tb 256 \
+        -eb 256 \
+        --n_warmup_steps 5000 \
+        --n_worker 4 \
+        --cuda \
+        --model_name ehd_perplexity_hlhd \
+        --model_config retweet/ehd_fenn_counterfactual1.yml \
+        --lr 0.001 \
+        --save_mode best \
+        --lr_sched \
+        --op_name AdamW \
+        --optim_config optimizer.yml \
+        --n_cycles 0.5 \
+        --grad_clip 1.0 \
+        --used_procedure TPP \
+        --used_model_name fenn \
+        --used_lr 0.002 \
+        -utb 32 \
+        --used_n_training_steps 400000 \
+        --used_model_config retweet/fenn.yml \
+        --used_dataloader_config retweet/fenn_dl.yml
+
+python3 ../start.py ehd_train\
+        --dataset_name retweet_10_25 \
+        --no_seed \
+        --used_dataloader_name generic \
+        --n_training_steps 100000 \
+        --n_evaluation_steps 1000 \
+        --n_report_steps 1000 \
+        -tb 256 \
+        -eb 256 \
+        --n_warmup_steps 5000 \
+        --n_worker 4 \
+        --cuda \
+        --model_name ehd_perplexity_hlhd \
+        --model_config retweet/ehd_fenn_counterfactual2.yml \
+        --lr 0.001 \
+        --save_mode best \
+        --lr_sched \
+        --op_name AdamW \
+        --optim_config optimizer.yml \
+        --n_cycles 0.5 \
+        --grad_clip 1.0 \
+        --used_procedure TPP \
+        --used_model_name fenn \
+        --used_lr 0.002 \
+        -utb 32 \
+        --used_n_training_steps 400000 \
+        --used_model_config retweet/fenn.yml \
+        --used_dataloader_config retweet/fenn_dl.yml
+
+python3 ../start.py ehd_train\
+        --dataset_name retweet_10_25 \
+        --no_seed \
+        --used_dataloader_name generic \
+        --n_training_steps 100000 \
+        --n_evaluation_steps 1000 \
+        --n_report_steps 1000 \
+        -tb 256 \
+        -eb 256 \
+        --n_warmup_steps 5000 \
+        --n_worker 4 \
+        --cuda \
+        --model_name ehd_perplexity_hlhd \
+        --model_config retweet/ehd_fenn_counterfactual3.yml \
+        --lr 0.001 \
+        --save_mode best \
+        --lr_sched \
+        --op_name AdamW \
+        --optim_config optimizer.yml \
+        --n_cycles 0.5 \
+        --grad_clip 1.0 \
+        --used_procedure TPP \
+        --used_model_name fenn \
+        --used_lr 0.002 \
+        -utb 32 \
+        --used_n_training_steps 400000 \
+        --used_model_config retweet/fenn.yml \
+        --used_dataloader_config retweet/fenn_dl.yml
+
+python3 ../start.py ehd_train\
+        --dataset_name retweet_10_25 \
+        --no_seed \
+        --used_dataloader_name generic \
+        --n_training_steps 100000 \
+        --n_evaluation_steps 1000 \
+        --n_report_steps 1000 \
+        -tb 256 \
+        -eb 256 \
+        --n_warmup_steps 5000 \
+        --n_worker 4 \
+        --cuda \
+        --model_name ehd_perplexity_hlhd \
+        --model_config retweet/ehd_fenn_counterfactual4.yml \
+        --lr 0.001 \
+        --save_mode best \
+        --lr_sched \
+        --op_name AdamW \
+        --optim_config optimizer.yml \
+        --n_cycles 0.5 \
+        --grad_clip 1.0 \
+        --used_procedure TPP \
+        --used_model_name fenn \
+        --used_lr 0.002 \
+        -utb 32 \
+        --used_n_training_steps 400000 \
+        --used_model_config retweet/fenn.yml \
+        --used_dataloader_config retweet/fenn_dl.yml
