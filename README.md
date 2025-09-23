@@ -1,7 +1,7 @@
 # Counterfactual and Factual Explainer for MTPP (CFF)
 
 This is the codebase of the ECAI 2025 paper "[Learning Marked Temporal Point Process Explanations
-based on Counterfactual and Factual Reasoning](2508.11943)".
+based on Counterfactual and Factual Reasoning](https://arxiv.org/abs/2508.11943)".
 
 ## Quick Start
 
