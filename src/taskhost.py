@@ -97,7 +97,7 @@ class TaskHost:
         torch.backends.cudnn.benchmark = False
         torch.use_deterministic_algorithms(False)
         torch.multiprocessing.set_sharing_strategy('file_system')
-        torch.set_num_threads(6)
+        # torch.set_num_threads(6)
         # For debug usage
         # torch.autograd.set_detect_anomaly(True)
 

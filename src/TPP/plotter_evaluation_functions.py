@@ -15,27 +15,6 @@ logger = getLogger(name = __file__)
 def draw(model, minibatch, desc, batch_idx, opt):
     '''
     This function will be called when task_name = graph
-
-    In the new pipeline, each plot is defined as a instruction list. draw_features() should extract and
-    call correct seaborn APIs with expected kwargs. The structure of the dict goes as follows:
-    {
-        ...
-        '[plot name]':
-        [
-            ...
-            {
-                'plot_type': '[plot_type]'
-                'length': [diagram length],
-                'height': [diagram height],
-                'kwargs':
-                {
-                    ...'[arguments sent to seaborn APIs.]'
-                }
-            }
-            ...
-        ]
-        ...
-    }
     '''
 
     plots = model('graph', minibatch, opt)
